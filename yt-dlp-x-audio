@@ -1,2 +1,2 @@
 #!/bin/bash
-yt-dlp -U && yt-dlp -x -f bestaudio "${1}"
+yt-dlp -U && yt-dlp -k -x -f bestaudio "${1}"
